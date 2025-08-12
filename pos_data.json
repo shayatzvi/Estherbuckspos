@@ -1,0 +1,131 @@
+{
+    "products": {
+        "12": {
+            "name": "SOMETHIN' YUMMY",
+            "price": 100.0
+        },
+        "13": {
+            "name": "Water",
+            "price": 95.66
+        },
+        "90": {
+            "name": "Pizza Slice (1)",
+            "price": 2.0
+        }
+    },
+    "orders": {
+        "b6a89a33": {
+            "id": "b6a89a33",
+            "items": [
+                {
+                    "id": "12",
+                    "name": "SOMETHIN' YUMMY",
+                    "price": 100.0,
+                    "quantity": 14,
+                    "subtotal": 1400.0
+                }
+            ],
+            "total": 1400.0,
+            "status": "completed",
+            "payment": {
+                "status": "paid",
+                "type": "cash",
+                "amount": 1400.0
+            },
+            "timestamp": "2025-08-12 17:45:59",
+            "table_number": "1"
+        },
+        "69eb5458": {
+            "id": "69eb5458",
+            "items": [
+                {
+                    "id": "12",
+                    "name": "SOMETHIN' YUMMY",
+                    "price": 100.0,
+                    "quantity": 1000001,
+                    "subtotal": 100000100.0
+                }
+            ],
+            "total": 100000100.0,
+            "status": "completed",
+            "payment": {
+                "status": "paid",
+                "type": "cash",
+                "amount": 100000100.0
+            },
+            "timestamp": "2025-08-12 17:50:25",
+            "table_number": "1"
+        },
+        "3be8f725": {
+            "id": "3be8f725",
+            "items": [
+                {
+                    "id": "12",
+                    "name": "SOMETHIN' YUMMY",
+                    "price": 100.0,
+                    "quantity": 1,
+                    "subtotal": 100.0
+                }
+            ],
+            "total": 100.0,
+            "status": "completed",
+            "payment": {
+                "status": "paid",
+                "type": "cash",
+                "amount": 100.0
+            },
+            "timestamp": "2025-08-12 17:53:58",
+            "table_number": "1"
+        },
+        "ca70eeaa": {
+            "id": "ca70eeaa",
+            "items": [
+                {
+                    "id": "12",
+                    "name": "SOMETHIN' YUMMY",
+                    "price": 100.0,
+                    "quantity": 1,
+                    "subtotal": 100.0
+                }
+            ],
+            "total": 100.0,
+            "status": "completed",
+            "payment": {
+                "status": "paid",
+                "type": "cash",
+                "amount": 100.0
+            },
+            "timestamp": "2025-08-12 18:10:21",
+            "table_number": "1"
+        },
+        "1fad6c21": {
+            "id": "1fad6c21",
+            "items": [
+                {
+                    "id": "12",
+                    "name": "SOMETHIN' YUMMY",
+                    "price": 100.0,
+                    "quantity": 1,
+                    "subtotal": 100.0
+                }
+            ],
+            "total": 100.0,
+            "status": "completed",
+            "payment": {
+                "status": "paid",
+                "type": "check",
+                "amount": 100.0
+            },
+            "timestamp": "2025-08-12 18:46:01",
+            "table_number": ""
+        }
+    },
+    "settings": {
+        "mode": "restaurant"
+    },
+    "sales_report": {
+        "total_revenue": 100001800.0,
+        "cash_payments": 100001700.0,
+        "check_payments": 100.0
+    }
+}
